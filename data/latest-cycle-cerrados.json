@@ -1,0 +1,142 @@
+{
+  "cycleAt": "2026-07-10T19:33:50.088Z",
+  "requestedScope": "cerrados",
+  "scope": "cerrados",
+  "diagnostics": {
+    "currentUrl": "https://new.clientify.com/team-inbox",
+    "title": "Inbox | Clientify",
+    "selectors": {
+      "allParagraphs": 85,
+      "chatScrollContainerLegacy": 0,
+      "messagesContainerLegacy": 0,
+      "chatWindowLegacy": 0,
+      "messageItems": 0,
+      "unreadBadges": 0,
+      "chatLinks": 0,
+      "emojiParagraphs": 9
+    }
+  },
+  "totalChatsDetected": 15,
+  "maxChatsPerCycle": 25,
+  "usersTargeted": [],
+  "usersProcessed": [],
+  "chats": [
+    {
+      "index": 0,
+      "panel": "Ddisponible •Lead frío| 0 Pts•Marcar favorito​ActivarPanel Nicolaspublinicolas55@gmail.com",
+      "urlsMeta": [
+        "https://fb.me/6nHJB1FHr"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T19:33:55.847Z",
+      "nomenclaturaBase": "10-07-0",
+      "nomenclaturaCompleta": "10-07-0A",
+      "tageoIntentado": true,
+      "tageoExitoso": true
+    },
+    {
+      "index": 1,
+      "panel": "SSusana •Lead frío| 0 Pts•Marcar favorito​ActivarPanel Nicolaspublinicolas55@gmail.com",
+      "urlsMeta": [
+        "https://fb.me/7YilKABY8"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T19:34:06.175Z",
+      "nomenclaturaBase": "10-07-0",
+      "nomenclaturaCompleta": "10-07-0A",
+      "tageoIntentado": true,
+      "tageoExitoso": true
+    },
+    {
+      "index": 2,
+      "panel": "MPMarcelo Palacio•Lead frío| 0 Pts•Marcar favorito​ActivarPanel Nicolaspublinicolas55@gmail.com",
+      "urlsMeta": [
+        "https://fb.me/6nHJB1FHr"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T19:34:15.833Z",
+      "nomenclaturaBase": "10-07-0",
+      "nomenclaturaCompleta": "10-07-0A",
+      "tageoIntentado": true,
+      "tageoExitoso": true
+    },
+    {
+      "index": 3,
+      "panel": "MMarcelo •Lead frío| 0 Pts•Marcar favorito​ActivarPanel Nicolaspublinicolas55@gmail.com",
+      "urlsMeta": [
+        "https://fb.me/6nHJB1FHr"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T19:34:25.784Z",
+      "nomenclaturaBase": "10-07-0",
+      "nomenclaturaCompleta": "10-07-0A",
+      "tageoIntentado": true,
+      "tageoExitoso": true
+    },
+    {
+      "index": 4,
+      "panel": "LLuciana •Lead frío| 0 Pts•Marcar favorito​ActivarPanel Nicolaspublinicolas55@gmail.com",
+      "urlsMeta": [
+        "https://fb.me/7YilKABY8"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T19:34:35.670Z",
+      "nomenclaturaBase": "10-07-0",
+      "nomenclaturaCompleta": "10-07-0A",
+      "tageoIntentado": true,
+      "tageoExitoso": true
+    },
+    {
+      "index": 5,
+      "panel": "YYoha •Lead frío| 0 Pts•Marcar favorito​ActivarPanel Nicolaspublinicolas55@gmail.com",
+      "urlsMeta": [
+        "https://fb.me/7YilKABY8"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T19:34:45.545Z",
+      "nomenclaturaBase": "10-07-0",
+      "nomenclaturaCompleta": "10-07-0A",
+      "tageoIntentado": true,
+      "tageoExitoso": true
+    },
+    {
+      "index": 6,
+      "panel": null,
+      "urlsMeta": [],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "10/07/2026 a las 01:10 PM",
+      "scannedAt": "2026-07-10T19:34:55.675Z"
+    },
+    {
+      "index": 7,
+      "panel": null,
+      "urlsMeta": [],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "09/07/2026 a las 01:37 PM",
+      "scannedAt": "2026-07-10T19:35:00.799Z"
+    },
+    {
+      "index": 8,
+      "panel": null,
+      "urlsMeta": [],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "09/07/2026 a las 01:38 PM",
+      "scannedAt": "2026-07-10T19:35:05.904Z"
+    }
+  ]
+}

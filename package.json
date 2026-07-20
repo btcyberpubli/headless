@@ -1,0 +1,25 @@
+{
+  "name": "clientify-headless-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Worker headless para extraer chats de Clientify sin tocar la extension",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
+    "front": "node src/ui/front.js",
+    "monitor": "set SCRAPER_SCOPE=todos&& set RUN_ONCE=0&& node src/index.js",
+    "monitor:todos": "set SCRAPER_SCOPE=todos&& set RUN_ONCE=0&& node src/index.js",
+    "monitor:cerrados": "set SCRAPER_SCOPE=cerrados&& set RUN_ONCE=0&& node src/index.js",
+    "monitor:usuarios": "set SCRAPER_SCOPE=usuarios&& set RUN_ONCE=0&& node src/index.js",
+    "check": "node --check src/index.js",
+    "start:todos": "set SCRAPER_SCOPE=todos&& set RUN_ONCE=0&& node src/index.js",
+    "start:cerrados": "set SCRAPER_SCOPE=cerrados&& set RUN_ONCE=0&& node src/index.js",
+    "start:usuarios": "set SCRAPER_SCOPE=usuarios&& set RUN_ONCE=0&& node src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^16.4.5",
+    "playwright-core": "^1.54.2"
+  }
+}

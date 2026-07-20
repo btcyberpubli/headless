@@ -1,0 +1,24 @@
+{
+  "cycleAt": "2026-07-10T02:37:57.457Z",
+  "requestedScope": "todos",
+  "scope": "todos",
+  "diagnostics": {
+    "currentUrl": "https://new.clientify.com/team-inbox",
+    "title": "Inbox | Clientify",
+    "selectors": {
+      "allParagraphs": 144,
+      "chatScrollContainerLegacy": 0,
+      "messagesContainerLegacy": 0,
+      "chatWindowLegacy": 0,
+      "messageItems": 0,
+      "unreadBadges": 0,
+      "chatLinks": 0,
+      "emojiParagraphs": 0
+    }
+  },
+  "totalChatsDetected": 18,
+  "maxChatsPerCycle": 25,
+  "usersTargeted": [],
+  "usersProcessed": [],
+  "chats": []
+}

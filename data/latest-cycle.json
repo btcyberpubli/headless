@@ -1,0 +1,154 @@
+{
+  "cycleAt": "2026-07-10T07:07:40.579Z",
+  "requestedScope": "todos",
+  "scope": "todos",
+  "diagnostics": {
+    "currentUrl": "https://new.clientify.com/team-inbox",
+    "title": "Inbox | Clientify",
+    "selectors": {
+      "allParagraphs": 108,
+      "chatScrollContainerLegacy": 0,
+      "messagesContainerLegacy": 0,
+      "chatWindowLegacy": 0,
+      "messageItems": 0,
+      "unreadBadges": 0,
+      "chatLinks": 0,
+      "emojiParagraphs": 10
+    }
+  },
+  "totalChatsDetected": 18,
+  "maxChatsPerCycle": 25,
+  "usersTargeted": [],
+  "usersProcessed": [],
+  "chats": [
+    {
+      "index": 0,
+      "panel": "PAPanel Arkano",
+      "urlsMeta": [],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "08/07/2026 a las 08:19 AM",
+      "scannedAt": "2026-07-10T07:07:47.209Z"
+    },
+    {
+      "index": 1,
+      "panel": "PAPanel Arkano",
+      "urlsMeta": [],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "09/07/2026 a las 08:32 AM",
+      "scannedAt": "2026-07-10T07:07:52.348Z"
+    },
+    {
+      "index": 2,
+      "panel": "PAPanel Arkano",
+      "urlsMeta": [],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "09/07/2026 a las 08:32 AM",
+      "scannedAt": "2026-07-10T07:07:57.476Z"
+    },
+    {
+      "index": 3,
+      "panel": "​CerrarPSPanel Scarlettscarlettcyberpubli@hotmail.com",
+      "urlsMeta": [
+        "https://fb.me/a9xzJ4N6g"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T07:08:02.625Z",
+      "nomenclaturaBase": "10-07-12",
+      "nomenclaturaCompleta": "10-07-12E",
+      "tageoIntentado": true,
+      "tageoExitoso": true
+    },
+    {
+      "index": 4,
+      "panel": "EHEn Her•Lead frío| 0 Pts•Marcar favorito​CerrarPFPanel Forturealfortu752@gmail.com",
+      "urlsMeta": [
+        "https://fb.me/8eEuYAhj8"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T07:08:12.150Z",
+      "nomenclaturaBase": "10-07-10",
+      "nomenclaturaCompleta": "10-07-10B",
+      "tageoIntentado": true,
+      "tageoExitoso": true
+    },
+    {
+      "index": 5,
+      "panel": "MMicayantoni •Lead frío| 0 Pts•Marcar favorito​CerrarPFPanel Forturealfortu752@gmail.com",
+      "urlsMeta": [
+        "https://fb.me/5TQI8lyaV",
+        "https://fb.me/63tb6qWFW",
+        "https://fb.me/6QdwDvjzw",
+        "https://fb.me/64PoqXNHo"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T07:08:21.778Z",
+      "nomenclaturaBase": "10-07-10",
+      "nomenclaturaCompleta": "10-07-10B",
+      "tageoIntentado": true,
+      "tageoExitoso": false
+    },
+    {
+      "index": 6,
+      "panel": "EEstefi •Lead frío| 0 Pts•Marcar favorito​CerrarPSPanel Scarlettscarlettcyberpubli@hotmail.com",
+      "urlsMeta": [
+        "https://fb.me/75y5lQ0nH"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T07:08:33.884Z",
+      "nomenclaturaBase": "10-07-12",
+      "nomenclaturaCompleta": "10-07-12C",
+      "tageoIntentado": true,
+      "tageoExitoso": true
+    },
+    {
+      "index": 7,
+      "panel": "​CerrarPSPanel Scarlettscarlettcyberpubli@hotmail.com",
+      "urlsMeta": [
+        "https://fb.me/20iRHiLy4p"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": true,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T07:08:43.377Z",
+      "nomenclaturaBase": "10-07-12",
+      "nomenclaturaCompleta": "10-07-12G!",
+      "tageoIntentado": true,
+      "tageoExitoso": true
+    },
+    {
+      "index": 8,
+      "panel": "​CerrarPSPanel Scarlettscarlettcyberpubli@hotmail.com",
+      "urlsMeta": [
+        "https://fb.me/20iRHiLy4p"
+      ],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "Ver publicación",
+      "scannedAt": "2026-07-10T07:08:52.804Z",
+      "nomenclaturaBase": "10-07-12",
+      "nomenclaturaCompleta": "10-07-12G",
+      "tageoIntentado": true,
+      "tageoExitoso": true
+    },
+    {
+      "index": 9,
+      "panel": "CC •Lead frío| 0 Pts•Marcar favorito​CerrarPFPanel Forturealfortu752@gmail.com",
+      "urlsMeta": [],
+      "hasCaida": false,
+      "hasCargaMessage": false,
+      "firstTimestamp": "10/07/2026 a las 12:14 AM",
+      "scannedAt": "2026-07-10T07:09:02.831Z"
+    }
+  ]
+}

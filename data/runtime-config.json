@@ -1,0 +1,39 @@
+{
+  "execution": {
+    "mode": "parallel",
+    "maxUsersPerPass": 5,
+    "maxConcurrencyPerProfile": 3
+  },
+  "profiles": {
+    "todos": {
+      "enabled": false,
+      "profileId": "823399741",
+      "label": "TODOS"
+    },
+    "cerrados": {
+      "enabled": false,
+      "profileId": "822415401",
+      "label": "CERRADOS"
+    },
+    "usuarios": {
+      "enabled": false,
+      "profileId": "822415391",
+      "label": "USUARIOS"
+    }
+  },
+  "users": [
+    {
+      "name": "3",
+      "enabled": true
+    },
+    {
+      "name": "1",
+      "enabled": true
+    },
+    {
+      "name": "2",
+      "enabled": true
+    }
+  ],
+  "updatedAt": "2026-07-15T01:36:38.894Z"
+}
